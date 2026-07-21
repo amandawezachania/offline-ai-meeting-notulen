@@ -1,0 +1,14 @@
+===== HASIL EVALUASI =====
+
+WER : 0.7952
+DER : 49.6464
+
+ROUGE-1
+Precision : 0.3164
+Recall    : 0.3373
+F1-Score  : 0.3265
+
+BERTScore
+Precision : 0.7039
+Recall    : 0.7319
+F1-Score  : 0.7176
